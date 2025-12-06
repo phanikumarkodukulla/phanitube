@@ -1,0 +1,7 @@
+<svg viewBox="0 0 48 48" xmlns="http://www.w3.org/2000/svg" width="48" height="48">
+  <!-- Blue background circle -->
+  <circle cx="24" cy="24" r="24" fill="#1f7adb"/>
+  
+  <!-- Play button (triangle) -->
+  <polygon points="18,14 18,34 32,24" fill="white"/>
+</svg>

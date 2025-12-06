@@ -1,0 +1,158 @@
+/* Footer Styles with Bootstrap Enhancement */
+footer {
+  background: linear-gradient(180deg, rgba(15, 15, 15, 0.98) 0%, rgba(0, 0, 0, 1) 100%) !important;
+  backdrop-filter: blur(20px);
+  box-shadow: 0 -2px 20px rgba(0, 0, 0, 0.5);
+  z-index: 1050;
+  min-height: 60px;
+}
+
+.footer-link {
+  color: #aaaaaa;
+  padding: 8px 12px;
+  border-radius: 12px;
+  transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+  position: relative;
+  min-width: 60px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+}
+
+.footer-link:hover {
+  color: #ffffff;
+  background-color: rgba(255, 255, 255, 0.1);
+  transform: translateY(-2px);
+}
+
+.footer-link.active-link {
+  color: #1f7adb;
+  background-color: rgba(31, 122, 219, 0.15);
+}
+
+.footer-link.active-link::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 30px;
+  height: 3px;
+  background: #1f7adb;
+  border-radius: 0 0 3px 3px;
+}
+
+.footer-icon {
+  font-size: 24px !important;
+  transition: transform 0.3s ease;
+  margin-bottom: 2px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 24px;
+  height: 24px;
+}
+
+.footer-link:hover .footer-icon {
+  transform: scale(1.1);
+}
+
+.footer-link.active-link .footer-icon {
+  animation: pulse 1s ease-in-out;
+}
+
+@keyframes pulse {
+  0%, 100% {
+    transform: scale(1);
+  }
+  50% {
+    transform: scale(1.1);
+  }
+}
+
+.footer-label {
+  font-size: 11px;
+  font-weight: 500;
+  letter-spacing: 0.3px;
+  opacity: 0.9;
+  margin-top: 2px;
+}
+
+.footer-link:hover .footer-label,
+.footer-link.active-link .footer-label {
+  opacity: 1;
+}
+
+/* Responsive Typography */
+@media (min-width: 576px) and (max-width: 767px) {
+  .footer-icon {
+    font-size: 22px !important;
+  }
+  
+  .footer-label {
+    font-size: 10px;
+  }
+}
+
+@media (max-width: 575px) {
+  footer {
+    min-height: 55px;
+  }
+  
+  .footer-link {
+    min-width: 50px;
+    padding: 6px 8px;
+  }
+  
+  .footer-icon {
+    font-size: 26px !important;
+  }
+}
+
+/* Extra Small Devices */
+@media (max-width: 380px) {
+  .footer-link {
+    min-width: 45px;
+    padding: 5px 6px;
+  }
+  
+  .footer-icon {
+    font-size: 24px !important;
+  }
+}
+
+/* Large Screens */
+@media (min-width: 1200px) {
+  .footer-link {
+    padding: 10px 16px;
+    min-width: 70px;
+  }
+  
+  .footer-icon {
+    font-size: 26px !important;
+  }
+  
+  .footer-label {
+    font-size: 12px;
+  }
+}
+
+/* Tablet Landscape */
+@media (min-width: 768px) and (max-width: 1024px) and (orientation: landscape) {
+  footer {
+    min-height: 55px;
+  }
+}
+
+/* Touch Device Optimization */
+@media (hover: none) and (pointer: coarse) {
+  .footer-link {
+    padding: 10px 12px;
+  }
+  
+  .footer-link:active {
+    background-color: rgba(255, 255, 255, 0.2);
+    transform: scale(0.95);
+  }
+}
